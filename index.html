@@ -78,17 +78,62 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <p class="section-lead">Explore our dollar exchange services.</p>
 
     <div class="cards">
-      <article class="card">
-        <div class="num">💵 → ₹</div>
-        <h3>Sell Dollars – Get INR</h3>
-        <p>Convert eligible US Dollar funds into Indian Rupees through authorised channels.</p>
-      </article>
+     <article class="card">
+  <div class="num" style="font-size:1rem; height:125px; display:flex; align-items:center; justify-content:center;">
+    <svg viewBox="0 0 300 120" width="100%" height="120">
+      <defs>
+        <linearGradient id="usd" x1="0" y1="0" x2="1" y2="1">
+          <stop stop-color="#b7f7d0"/>
+          <stop offset="1" stop-color="#159957"/>
+        </linearGradient>
+        <linearGradient id="inr" x1="0" y1="0" x2="1" y2="1">
+          <stop stop-color="#ffe69a"/>
+          <stop offset="1" stop-color="#d99a25"/>
+        </linearGradient>
+      </defs>
+      <g transform="rotate(-10 65 55)">
+        <rect x="15" y="28" width="92" height="55" rx="9" fill="url(#usd)"/>
+        <rect x="21" y="34" width="80" height="43" rx="5" fill="none" stroke="#fff" stroke-width="2"/>
+        <text x="61" y="68" text-anchor="middle" font-size="37" font-weight="bold" fill="#075b37">$</text>
+      </g>
+      <path d="M118 55 H178 M165 43 L178 55 L165 67" fill="none" stroke="#67e8f9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="232" cy="55" r="39" fill="url(#inr)" stroke="#fff0b8" stroke-width="3"/>
+      <circle cx="232" cy="55" r="31" fill="none" stroke="#fff4cf" stroke-width="2"/>
+      <text x="232" y="69" text-anchor="middle" font-size="43" font-weight="bold" fill="#70430b">₹</text>
+    </svg>
+  </div>
+  <h3>Sell Dollars – Get INR</h3>
+  <p>Convert eligible US Dollar funds into Indian Rupees through authorised channels.</p>
+</article>
 
-      <article class="card">
-        <div class="num">₹ → 💵</div>
-        <h3>Buy Dollars</h3>
-        <p>Explore eligible US Dollar purchase options through authorised providers.</p>
-      </article>
+<article class="card">
+  <div class="num" style="font-size:1rem; height:125px; display:flex; align-items:center; justify-content:center;">
+    <svg viewBox="0 0 300 120" width="100%" height="120">
+      <defs>
+        <linearGradient id="buyusd" x1="0" y1="0" x2="1" y2="1">
+          <stop stop-color="#b7f7d0"/>
+          <stop offset="1" stop-color="#159957"/>
+        </linearGradient>
+        <linearGradient id="buyinr" x1="0" y1="0" x2="1" y2="1">
+          <stop stop-color="#ffe69a"/>
+          <stop offset="1" stop-color="#d99a25"/>
+        </linearGradient>
+      </defs>
+      <circle cx="67" cy="55" r="39" fill="url(#buyinr)" stroke="#fff0b8" stroke-width="3"/>
+      <circle cx="67" cy="55" r="31" fill="none" stroke="#fff4cf" stroke-width="2"/>
+      <text x="67" y="69" text-anchor="middle" font-size="43" font-weight="bold" fill="#70430b">₹</text>
+      <path d="M120 55 H180 M165 43 L180 55 L165 67" fill="none" stroke="#67e8f9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g transform="rotate(10 230 55)">
+        <rect x="190" y="28" width="95" height="55" rx="9" fill="url(#buyusd)"/>
+        <rect x="196" y="34" width="83" height="43" rx="5" fill="none" stroke="#fff" stroke-width="2"/>
+        <text x="237" y="68" text-anchor="middle" font-size="37" font-weight="bold" fill="#075b37">$</text>
+      </g>
+    </svg>
+  </div>
+  <h3>Buy Dollars</h3>
+  <p>Explore eligible US Dollar purchase options through authorised providers.</p>
+</article>
+
     </div>
   </div>
 </section>
