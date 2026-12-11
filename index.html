@@ -236,53 +236,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <p class="section-lead">Have questions about becoming a host? Contact the StreamConnect team on WhatsApp.</p>
   <a class="btn primary" href="https://wa.me/919022190985?text=Hello%20StreamConnect%2C%20please%20share%20details%20about%20joining%20as%20a%20host." target="_blank" rel="noopener">Chat on WhatsApp</a>
 </section>
-</main>
-<footer><div class="wrap"><span>© <span id="year">2026</span> StreamConnect</span><span>Go Live. Connect. Grow.</span></div></footer>
-<script>
-const slides = document.querySelectorAll('.host-slides img');
-const dotsContainer = document.querySelector('.slider-dots');
-const prevBtn = document.querySelector('.slider-prev');
-const nextBtn = document.querySelector('.slider-next');
-
-let currentSlide = 0;
-let slideTimer;
-
-slides.forEach((slide, index) => {
-  const dot = document.createElement('button');
-  dot.type = 'button';
-  dot.setAttribute('aria-label', 'Go to slide ' + (index + 1));
-  dot.addEventListener('click', () => showSlide(index));
-  dotsContainer.appendChild(dot);
-});
-
-const dots = dotsContainer.querySelectorAll('button');
-
-function showSlide(index) {
-  slides[currentSlide].classList.remove('active');
-  dots[currentSlide].classList.remove('active');
-
-  currentSlide = (index + slides.length) % slides.length;
-
-  slides[currentSlide].classList.add('active');
-  dots[currentSlide].classList.add('active');
-
-  resetTimer();
-}
-
-function resetTimer() {
-  clearInterval(slideTimer);
-  slideTimer = setInterval(() => {
-    showSlide(currentSlide + 1);
-  }, 4500);
-}
-
-prevBtn.addEventListener('click', () => showSlide(currentSlide - 1));
-nextBtn.addEventListener('click', () => showSlide(currentSlide + 1));
-
-showSlide(0);
-</script>
-
-<section class="earnings-section">
+  <section class="earnings-section">
   <div class="earnings-heading">
     <span class="heading-icon">💎</span>
     <div>
@@ -444,4 +398,51 @@ showSlide(0);
 }
 </style>
 </body>
+</main>
+<footer><div class="wrap"><span>© <span id="year">2026</span> StreamConnect</span><span>Go Live. Connect. Grow.</span></div></footer>
+<script>
+const slides = document.querySelectorAll('.host-slides img');
+const dotsContainer = document.querySelector('.slider-dots');
+const prevBtn = document.querySelector('.slider-prev');
+const nextBtn = document.querySelector('.slider-next');
+
+let currentSlide = 0;
+let slideTimer;
+
+slides.forEach((slide, index) => {
+  const dot = document.createElement('button');
+  dot.type = 'button';
+  dot.setAttribute('aria-label', 'Go to slide ' + (index + 1));
+  dot.addEventListener('click', () => showSlide(index));
+  dotsContainer.appendChild(dot);
+});
+
+const dots = dotsContainer.querySelectorAll('button');
+
+function showSlide(index) {
+  slides[currentSlide].classList.remove('active');
+  dots[currentSlide].classList.remove('active');
+
+  currentSlide = (index + slides.length) % slides.length;
+
+  slides[currentSlide].classList.add('active');
+  dots[currentSlide].classList.add('active');
+
+  resetTimer();
+}
+
+function resetTimer() {
+  clearInterval(slideTimer);
+  slideTimer = setInterval(() => {
+    showSlide(currentSlide + 1);
+  }, 4500);
+}
+
+prevBtn.addEventListener('click', () => showSlide(currentSlide - 1));
+nextBtn.addEventListener('click', () => showSlide(currentSlide + 1));
+
+showSlide(0);
+</script>
+
+
 </html>
