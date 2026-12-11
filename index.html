@@ -397,6 +397,43 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   }
 }
 </style>
+  
+<style>
+/* Compact Earnings Layout */
+.earnings-section {
+  max-width: 1000px !important;
+  width: calc(100% - 30px) !important;
+  margin: 30px auto !important;
+  padding: 22px 15px !important;
+}
+
+.earnings-container {
+  grid-template-columns: repeat(3, minmax(0, 220px)) !important;
+  justify-content: center !important;
+  gap: 16px !important;
+}
+
+.earning-card {
+  width: 100% !important;
+  max-width: 220px !important;
+  padding: 8px !important;
+  margin: auto !important;
+}
+
+.earning-card img {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+@media(max-width: 650px) {
+  .earnings-container {
+    grid-template-columns: minmax(0, 260px) !important;
+  }
+}
+</style>
+
 </body>
 </main>
 <footer><div class="wrap"><span>© <span id="year">2026</span> StreamConnect</span><span>Go Live. Connect. Grow.</span></div></footer>
