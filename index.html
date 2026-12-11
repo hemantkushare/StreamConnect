@@ -281,5 +281,82 @@ nextBtn.addEventListener('click', () => showSlide(currentSlide + 1));
 
 showSlide(0);
 </script>
+  
+<section class="earnings-section">
+  <h2>My Earnings</h2>
+  <p class="earnings-subtitle">Track your income and payments</p>
+
+  <div class="earnings-container">
+
+    <div class="earning-card">
+      <div class="earning-icon">📅</div>
+      <h3>Daily Earnings</h3>
+      <h2>$0.00</h2>
+      <p>Today's Income</p>
+    </div>
+
+    <div class="earning-card">
+      <div class="earning-icon">📊</div>
+      <h3>Weekly Earnings</h3>
+      <h2>$0.00</h2>
+      <p>This Week's Income</p>
+    </div>
+
+    <div class="earning-card">
+      <div class="earning-icon">💰</div>
+      <h3>Monthly Earnings</h3>
+      <h2>$0.00</h2>
+      <p>This Month's Income</p>
+    </div>
+
+  </div>
+</section>
+
+<style>
+.earnings-section {
+  padding: 30px 15px;
+  text-align: center;
+  color: white;
+  background: #101827;
+  border-radius: 15px;
+  margin: 20px 0;
+}
+
+.earnings-subtitle {
+  color: #aab4c5;
+}
+
+.earnings-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.earning-card {
+  padding: 25px 12px;
+  border-radius: 15px;
+  background: #1d293b;
+  border: 1px solid #34445c;
+}
+
+.earning-icon {
+  font-size: 30px;
+}
+
+.earning-card h2 {
+  color: #36e6a0;
+}
+
+.earning-card p {
+  color: #aab4c5;
+}
+
+@media (max-width: 600px) {
+  .earnings-container {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
 </body>
 </html>
