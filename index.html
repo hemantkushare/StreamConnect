@@ -281,35 +281,119 @@ nextBtn.addEventListener('click', () => showSlide(currentSlide + 1));
 
 showSlide(0);
 </script>
-  <section class="earnings-section">
-  <h2>💎 My Earnings</h2>
-  <p class="earnings-subtitle">Track your income and payments</p>
+
+<section class="earnings-section">
+  <div class="earnings-heading">
+    <span class="heading-icon">💎</span>
+    <div>
+      <h2>MY EARNINGS</h2>
+      <p>Your Income Dashboard</p>
+    </div>
+    <span class="live-label">● OVERVIEW</span>
+  </div>
 
   <div class="earnings-container">
 
     <div class="earning-card">
-      <img src="daily-earnings.png" alt="Daily Earnings">
-      <h3>Daily Earnings</h3>
-      <h2>$</h2>
-      <p>Today's Income</p>
+      <img src="daily-earnings.png"
+           alt="Daily Earnings">
     </div>
 
     <div class="earning-card">
-      <img src="weekly-earnings.png" alt="Weekly Earnings">
-      <h3>Weekly Earnings</h3>
-      <h2>$</h2>
-      <p>This Week's Income</p>
+      <img src="weekly-earnings.png"
+           alt="Weekly Earnings">
     </div>
 
     <div class="earning-card">
-      <img src="monthly-earnings.png" alt="Monthly Earnings">
-      <h3>Monthly Earnings</h3>
-      <h2>$</h2>
-      <p>This Month's Income</p>
+      <img src="monthly-earnings.png"
+           alt="Monthly Earnings">
     </div>
 
   </div>
 </section>
+
+<style>
+.earnings-section {
+  padding: 30px 18px;
+  margin: 20px 0;
+  background: linear-gradient(135deg,#071329,#101e38);
+  border: 1px solid #263e63;
+  border-radius: 22px;
+}
+
+.earnings-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  margin-bottom: 28px;
+  color: white;
+}
+
+.heading-icon {
+  font-size: 35px;
+}
+
+.earnings-heading h2 {
+  margin: 0;
+  font-size: 25px;
+  letter-spacing: 2px;
+  color: #f5c96b;
+}
+
+.earnings-heading p {
+  margin: 5px 0 0;
+  color: #a9bbd6;
+  font-size: 13px;
+}
+
+.live-label {
+  font-size: 10px;
+  color: #38e9a8;
+  border: 1px solid #38e9a8;
+  border-radius: 20px;
+  padding: 7px 10px;
+}
+
+.earnings-container {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+}
+
+.earning-card {
+  overflow: hidden;
+  border-radius: 18px;
+  background: #101d35;
+  border: 1px solid #344e77;
+  transition: .3s;
+}
+
+.earning-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 22px #267aff70;
+}
+
+.earning-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+@media(max-width:650px) {
+  .earnings-container {
+    grid-template-columns: 1fr;
+  }
+
+  .earning-card {
+    max-width: 330px;
+    width: 100%;
+    margin: auto;
+  }
+}
+</style>
 
 <style>
 .earnings-section {
